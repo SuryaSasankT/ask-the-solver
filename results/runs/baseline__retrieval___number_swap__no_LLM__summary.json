@@ -1,0 +1,27 @@
+{
+  "run": "baseline: retrieval + number swap (no LLM)",
+  "method": "baseline",
+  "split": "test",
+  "n_problems": 268,
+  "excluded_unsolvable_references": 21,
+  "accuracy": 0.08955223880597014,
+  "accuracy_first_try": 0.08955223880597014,
+  "execution_rate": 0.8470149253731343,
+  "mean_attempts": 1.0,
+  "outcomes": {
+    "correct": 24,
+    "wrong_value": 203,
+    "infeasible": 36,
+    "unbounded": 5
+  },
+  "accuracy_by_constraint_type": {
+    "linear": 0.08016877637130802,
+    "lowerbound": 0.011904761904761904,
+    "ratio": 0.04918032786885246,
+    "sum": 0.14893617021276595,
+    "upperbound": 0.10869565217391304,
+    "xby": 0.029411764705882353,
+    "xy": 0.030303030303030304
+  },
+  "seconds": 12.3
+}

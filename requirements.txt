@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+pyomo>=6.7
+highspy>=1.7
+anthropic>=0.40
+openai>=1.50
+matplotlib>=3.8
+streamlit>=1.40
+pytest>=8.0
+# optional: run the same models through LangChain (--backend langchain)
+# langchain-anthropic
+# langchain-openai

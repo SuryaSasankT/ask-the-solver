@@ -1,0 +1,3 @@
+run,method,split,n_problems,accuracy,accuracy_first_try,execution_rate,mean_attempts
+reference (annotated model),reference,test,268,1.0,1.0,1.0,1.0
+baseline: retrieval + number swap (no LLM),baseline,test,268,0.08955223880597014,0.08955223880597014,0.8470149253731343,1.0
